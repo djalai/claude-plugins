@@ -1,0 +1,16 @@
+{
+  "name": "djalai-claude-plugins",
+  "owner": { "name": "Djalai" },
+  "plugins": [
+    {
+      "name": "statusline-pro",
+      "description": "Statusline Claude Code : quotas contexte/5h/7j, coûts et tokens via ccusage",
+      "source": "./plugins/statusline-pro"
+    },
+    {
+      "name": "djalai-toolkit",
+      "description": "Commands, skills et agents perso pour Claude Code",
+      "source": "./plugins/djalai-toolkit"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "djalai-toolkit",
+  "version": "0.1.0",
+  "description": "Commands, skills et agents perso pour Claude Code",
+  "author": { "name": "Djalai" }
+}

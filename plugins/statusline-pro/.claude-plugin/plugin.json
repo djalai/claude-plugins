@@ -1,0 +1,6 @@
+{
+  "name": "statusline-pro",
+  "version": "1.0.0",
+  "description": "Statusline Claude Code : quotas contexte/5h/7j, coûts et tokens via ccusage",
+  "author": { "name": "Djalai" }
+}
